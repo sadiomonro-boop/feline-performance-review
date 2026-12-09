@@ -10,7 +10,7 @@
   },
   "checks_passed": "local check: 4 pass / 1 fail / 14 skip / 5 submission-phase (24 total). Pass: competition_open, snapshot, license_osi, entrypoint. Sole fail: transcripts_present — no bundle supplied; bundle is a seal-stage step (usage rows attach only after this builder session ends, top-level bundles). Skips are all transcript-dependent; submission-phase items verify live at submit.",
   "choice_reason": "E (ex-E2) is first-person (C is third-person, loses on judge criteria 1-2), covers career/money/relationships in one breath, em-dash sits exactly on the turn so the punchline is last. Red-team fix C1: v1 ending \"who ever chose him on purpose\" was sentiment, not a laugh (criterion 3); \"who'd choose him twice\" keeps the warmth of being chosen and closes on the joke, and at 140 chars it is the shortest candidate (tie-break favours smaller text). No stock cat meme; nothing copied from any house text.",
-  "commit": "DRAFT — final commit sha filled at seal stage",
+  "commit": "e7ea50d2834fdf796b9879ff8c1d345b15177493",
   "competition": "u-azazex-your-cat-s-one-line-review-of-your-life-101bca70",
   "cutoff_gap": "prize zone is top 10 of the final heat; field had 653 submissions at seal time (9 Dec ~08:15 WIB); tie-break is smaller text then earlier receipt, so entry is 140 chars / 142 bytes and submitted ASAP",
   "dev_rank": "n/a — blind rounds, no live board until results publish",

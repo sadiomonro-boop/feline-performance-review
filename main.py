@@ -19,11 +19,14 @@ import sys
 # The review. One line, first-person cat voice: the human's career
 # (a title), money (a salary) and relationships (a woman who hates fur)
 # all pass through feline judgement, and the sentence stops on the turn
-# that makes an owner laugh first and worry second.
+# that makes an owner laugh first and worry second. Red-team fix (C1):
+# the v1 ending ("who ever chose him on purpose") was sentiment, not a
+# laugh; "who'd choose him twice" keeps the warmth of being chosen and
+# closes on the joke instead. 140 characters / 142 bytes.
 LINE = (
     "My human chases a title, a salary, and a woman who hates fur, "
     "then comes home to me \u2014 the only creature in this flat "
-    "who ever chose him on purpose."
+    "who'd choose him twice."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
